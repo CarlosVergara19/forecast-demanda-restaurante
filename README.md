@@ -29,7 +29,7 @@ El restaurante planificaba compras, producción y turnos mirando el mes anterior
 
 Los reportes mensuales no eran tablas: eran hojas de Excel diseñadas para imprimirse. Las categorías aparecen como títulos sueltos en la primera columna, los productos debajo, los días del mes como columnas 1–31, y entremedio hay subtotales, encabezados repetidos y filas en blanco.
 
-![Formato del archivo de origen](docs/img/excel_origen.png)
+![Formato del archivo de origen](docs/img/excel_origen.jpeg)
 
 Buena parte del trabajo fue escribir un parser que recorre cada hoja fila por fila, detecta dónde empieza y termina cada sección, descarta lo que no es un producto, y convierte todo a formato largo: una fila por producto y día.
 
@@ -171,4 +171,6 @@ Genera `outputs/backtest_resumen.csv`, `outputs/modelo_por_categoria.csv`, `outp
 
 Proyecto desarrollado durante mi práctica profesional de Ingeniería de Sistemas. Los datos pertenecen a la empresa y se publican anonimizados con su autorización.
 
-**Carlos Andrés Vergara Jiménez** — [LinkedIn](#) · [Correo](#)
+**Carlos Andrés Vergara Jiménez** — Ingeniero de Sistemas, enfocado en analítica de datos.
+
+[LinkedIn](https://www.linkedin.com/in/carlos-andr%C3%A9s-vergara-jim%C3%A9nez-06386b243/)

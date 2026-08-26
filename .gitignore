@@ -1,0 +1,29 @@
+# ---- Datos privados del cliente: NO se publican ----
+data/privado/
+data/raw/
+*_ORIGINAL.xlsx
+ventas_unificadas*.xlsx
+mapeo_productos.csv
+ 
+# Informe con datos personales (cédula, teléfonos)
+docs/informe_completo.*
+ 
+# Archivos temporales de Excel
+~$*
+.~lock.*
+ 
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+ 
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+*.log
+ 

@@ -1,0 +1,31 @@
+categoria,modelo,mae,rmse
+CHUZOPAN,ensemble,5.96,7.34
+CHUZOPAN,media_movil_7,7.45,8.76
+CHUZOPAN,naive_semanal,7.28,9.04
+CHUZOPAN,random_forest,6.07,7.59
+CHUZOPAN,sarima,6.5,7.91
+DESGRANADOS,ensemble,13.48,16.28
+DESGRANADOS,media_movil_7,19.92,22.79
+DESGRANADOS,naive_semanal,15.07,18.48
+DESGRANADOS,random_forest,13.93,16.77
+DESGRANADOS,sarima,14.37,17.18
+HAMBURGUESAS,ensemble,13.5,16.72
+HAMBURGUESAS,media_movil_7,16.92,20.68
+HAMBURGUESAS,naive_semanal,14.58,18.06
+HAMBURGUESAS,random_forest,13.21,16.65
+HAMBURGUESAS,sarima,14.69,17.74
+LASAÑAS,ensemble,14.84,18.9
+LASAÑAS,media_movil_7,11.02,15.32
+LASAÑAS,naive_semanal,14.56,20.07
+LASAÑAS,random_forest,11.96,16.1
+LASAÑAS,sarima,28.64,32.51
+PERROS CALIENTES,ensemble,4.41,5.52
+PERROS CALIENTES,media_movil_7,5.71,6.66
+PERROS CALIENTES,naive_semanal,5.53,6.97
+PERROS CALIENTES,random_forest,4.17,5.65
+PERROS CALIENTES,sarima,5.08,5.95
+PIZZAS,ensemble,28.21,35.24
+PIZZAS,media_movil_7,47.73,56.67
+PIZZAS,naive_semanal,36.52,45.97
+PIZZAS,random_forest,28.12,34.97
+PIZZAS,sarima,31.1,38.17

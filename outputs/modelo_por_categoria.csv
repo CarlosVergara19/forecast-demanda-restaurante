@@ -1,0 +1,7 @@
+categoria,modelo_elegido,mae,mae_naive,mejora_vs_naive_pct,total_pronosticado
+CHUZOPAN,random_forest,6.07,7.28,16.6,207
+DESGRANADOS,ensemble,13.48,15.07,10.5,953
+HAMBURGUESAS,random_forest,13.21,14.58,9.4,743
+LASAÑAS,media_movil_7,11.02,14.56,24.3,360
+PERROS CALIENTES,random_forest,4.17,5.53,24.7,161
+PIZZAS,random_forest,28.12,36.52,23.0,4238

@@ -123,15 +123,6 @@ La versión entregada al cliente tenía dos problemas que encontré al revisar e
 
 ---
 
-## Próximos pasos
-
-- [ ] Contrastar el pronóstico de noviembre 2025 contra las ventas reales de ese mes
-- [ ] Variables exógenas: festivos colombianos, promociones, clima — es la "X" de SARIMAX, que aquí no se aprovechó
-- [ ] Intervalos de predicción, no solo el valor puntual: para decidir una compra importa más el escenario alto que el promedio
-- [ ] Probar LightGBM y un modelo global multi-categoría en lugar de seis modelos independientes
-- [ ] Automatizar la carga mensual y el refresco del dashboard
-
----
 
 ## Estructura
 
